@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mission 2 : répondre aux utilisateurs. William Largeaut</title>
+<meta name="description" content="Support et assistance aux utilisateurs chez Elogie-Siemp : vie d'un ticket, priorités et méthode de diagnostic réseau.">
+<meta property="og:title" content="Mission 2 : répondre aux utilisateurs. William Largeaut">
+<meta property="og:description" content="Support et assistance aux utilisateurs chez Elogie-Siemp : vie d'un ticket, priorités et méthode de diagnostic réseau.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('theme')}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')</script>
+<link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.bunny.net/css?family=bricolage-grotesque:500,700,800|instrument-sans:400,500,600,700&amp;display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="brand" href="index.html">William Largeaut</a>
+    <nav class="nav" id="menu" aria-label="Navigation principale">
+      <a href="index.html"><span class="roll"><span data-t="Accueil">Accueil</span></span></a>
+      <a href="entreprise.html"><span class="roll"><span data-t="Entreprise">Entreprise</span></span></a>
+      <a href="missions.html" aria-current="page"><span class="roll"><span data-t="Missions E5">Missions E5</span></span></a>
+    </nav>
+    <button class="daynight" type="button" aria-label="Changer de thème"><i></i><b></b><b></b><b></b></button>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="contenu">
+<section class="head head--m wrap">
+  <a class="back" href="missions.html"><svg class="arrow" viewBox="0 0 22 16" aria-hidden="true"><path d="M2 8h17M13 2l6 6-6 6"/></svg> Toutes les missions</a>
+  <h1>Répondre aux utilisateurs</h1>
+  <div class="head__low">
+    <p class="lede">Prendre en charge une demande d’assistance, trouver la cause et rendre à l’utilisateur un outil qui fonctionne.</p>
+    <dl class="facts">
+      <div><dt>Cadre</dt><dd>Alternance chez Elogie‑Siemp</dd></div>
+      <div><dt>Mon rôle</dt><dd>Technicien informatique</dd></div>
+      <div><dt>Épreuve</dt><dd>E5, mission 2</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section wrap">
+  <div class="two">
+    <h2>Contexte et besoin</h2>
+    <div class="prose">
+      <p>Mot de passe expiré, imprimante muette, logiciel qui refuse de s’ouvrir : pour l’utilisateur, le travail s’arrête. Il attend une réponse claire et une solution.</p>
+      <p>Pour le service informatique, chaque demande doit laisser une trace. Un ticket permet de savoir qui a demandé quoi, qui s’en occupe et ce qui a été fait.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section wrap">
+  <h2>La vie d’un ticket</h2>
+  <div class="ticket-zone">
+    <div class="states" role="tablist" aria-label="Étapes du ticket" aria-orientation="vertical">
+      <button role="tab" type="button" data-d="La demande arrive. Je note qui appelle, depuis quel poste, ce qui se passe exactement et depuis quand. Une capture du message d'erreur fait souvent gagner du temps.">Nouveau</button>
+      <button role="tab" type="button" data-d="Je distingue l'incident (quelque chose ne marche plus) de la demande (un nouvel accès, un nouveau logiciel), puis je fixe la priorité selon l'impact et l'urgence.">Qualifié</button>
+      <button role="tab" type="button" data-d="Je cherche la cause, à distance ou sur place, en ne changeant qu'une chose à la fois. Si le problème dépasse mon périmètre ou mes droits, je transmets à la bonne personne avec ce que j'ai déjà vérifié.">En cours</button>
+      <button role="tab" type="button" data-d="Le problème est corrigé. Je teste avec l'utilisateur, sur son poste, dans la situation où la panne apparaissait. J'écris la solution dans le ticket.">Résolu</button>
+      <button role="tab" type="button" data-d="L'utilisateur confirme que tout fonctionne et le ticket est fermé. La solution reste consultable si la même panne revient.">Clos</button>
+    </div>
+    <article class="ticket" aria-live="polite">
+      <div class="ticket__top"><span>Exemple fictif</span><b class="pill">Nouveau</b></div>
+      <h3>« Je n’ai plus accès au réseau depuis ce matin »</h3>
+      <p class="ticket__txt"></p>
+      <div class="btns"><button class="btn btn--main" type="button" data-next><span>Étape suivante</span></button></div>
+    </article>
+  </div>
+</section>
+
+<section class="section wrap">
+  <div class="two">
+    <div>
+      <h2>Fixer la priorité</h2>
+      <p class="muted" style="margin-top:1.125rem;max-width:36ch">La matrice impact et urgence vient des bonnes pratiques ITIL. Choisissez une case pour voir la réponse attendue.</p>
+    </div>
+    <div>
+      <div class="matrix">
+        <span></span><span class="c">Peut attendre</span><span class="c">Gêne le travail</span><span class="c">Bloque le travail</span>
+        <span>Toute l’entreprise</span><button type="button" data-p="3" style="--k:46%" aria-label="Priorité 3">P3</button><button type="button" data-p="2" style="--k:72%;--k-c:var(--on-accent)" aria-label="Priorité 2">P2</button><button type="button" data-p="1" style="--k:100%;--k-c:var(--on-accent)" aria-label="Priorité 1">P1</button>
+        <span>Un service</span><button type="button" data-p="4" style="--k:22%" aria-label="Priorité 4">P4</button><button type="button" data-p="3" style="--k:46%" aria-label="Priorité 3">P3</button><button type="button" data-p="2" style="--k:72%;--k-c:var(--on-accent)" aria-label="Priorité 2">P2</button>
+        <span>Une personne</span><button type="button" data-p="5" style="--k:0%" aria-label="Priorité 5">P5</button><button type="button" data-p="4" style="--k:22%" aria-label="Priorité 4">P4</button><button type="button" data-p="3" style="--k:46%" aria-label="Priorité 3">P3</button>
+      </div>
+      <p class="matrix__out" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<section class="diag deep">
+  <div class="wrap">
+    <h2>« Je n’ai plus de réseau »</h2>
+    <p class="lede">Ma méthode de diagnostic : suivre le chemin du câble et valider chaque point avant de passer au suivant.</p>
+    <div class="path" aria-hidden="true">
+      <svg viewBox="0 0 1000 150">
+        <path class="wire" d="M100 75c50 50 150 50 200 0s150-50 200 0 150 50 200 0 150-50 200 0"/>
+        <path class="live" pathLength="1" d="M100 75c50 50 150 50 200 0s150-50 200 0 150 50 200 0 150-50 200 0"/>
+        <g class="node"><rect x="62" y="37" width="76" height="76" rx="16"/><path d="M84 92V64h32v28zM91 64v8M97 64v8M103 64v8M109 64v8M92 92v-8h16v8"/></g>
+        <g class="node"><rect x="262" y="37" width="76" height="76" rx="16"/><path d="M280 58h40v27h-40zM274 94h52"/></g>
+        <g class="node"><rect x="462" y="37" width="76" height="76" rx="16"/><path d="M478 76h44v16h-44zM486 84h.1M494 84h.1M488 76l-6-18M512 76l6-18"/></g>
+        <g class="node"><rect x="662" y="37" width="76" height="76" rx="16"/><circle cx="700" cy="75" r="20"/><path d="M680 75h40M700 55c-13 12-13 28 0 40M700 55c13 12 13 28 0 40"/></g>
+        <g class="node"><rect x="862" y="37" width="76" height="76" rx="16"/><path d="M880 56h40v38h-40zM880 66h40M888 76h14M888 84h22"/></g>
+      </svg>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Étapes du diagnostic">
+      <button role="tab" type="button">Liaison</button><button role="tab" type="button">Adresse IP</button><button role="tab" type="button">Passerelle</button><button role="tab" type="button">DNS</button><button role="tab" type="button">Service</button>
+    </div>
+    <div class="diag__out" role="tabpanel"><div><h3>Le poste est-il branché ?</h3><p>Câble enfoncé, voyants de la prise allumés, Wi‑Fi actif et mode avion coupé. Si un autre câble ou une autre prise règle le problème, la panne est physique.</p></div><pre class="cmd"><span>PS&gt;</span> Get-NetAdapter</pre></div>
+    <div class="diag__out" role="tabpanel" hidden><div><h3>Le poste a-t-il reçu une adresse ?</h3><p>Une adresse en 169.254.x.x signifie que le poste n’a pas obtenu de réponse du serveur DHCP. Je demande alors un nouveau bail.</p></div><pre class="cmd"><span>&gt;</span> ipconfig /all
+<span>&gt;</span> ipconfig /release
+<span>&gt;</span> ipconfig /renew</pre></div>
+    <div class="diag__out" role="tabpanel" hidden><div><h3>Le poste sort-il de son réseau local ?</h3><p>Je teste la passerelle dont l’adresse figure dans le résultat précédent. Si elle répond, le réseau local fonctionne et je peux chercher plus loin.</p></div><pre class="cmd"><span>&gt;</span> ping adresse-de-la-passerelle</pre></div>
+    <div class="diag__out" role="tabpanel" hidden><div><h3>Les noms sont-ils traduits en adresses ?</h3><p>Si une adresse IP répond mais pas un nom de site, le problème vient du DNS. Je vérifie le serveur DNS configuré et je vide le cache.</p></div><pre class="cmd"><span>&gt;</span> nslookup elogie-siemp.paris
+<span>&gt;</span> ipconfig /flushdns</pre></div>
+    <div class="diag__out" role="tabpanel" hidden><div><h3>Le service lui-même répond-il ?</h3><p>Quand tout le reste est bon, je teste le port de l’application. S’il est fermé pour tout le monde, l’incident concerne le serveur et sa priorité augmente.</p></div><pre class="cmd"><span>PS&gt;</span> Test-NetConnection elogie-siemp.paris -Port 443</pre></div>
+  </div>
+</section>
+
+<section class="section wrap">
+  <h2>Compétences mobilisées</h2>
+  <ul class="comp">
+    <li><h3>Répondre aux incidents et aux demandes d’assistance et d’évolution</h3><ul><li>Collecter, suivre et orienter des demandes</li><li>Traiter des demandes concernant les services réseau et système, applicatifs</li><li>Traiter des demandes concernant les applications</li></ul></li>
+    <li><h3>Mettre à disposition des utilisateurs un service informatique</h3><ul><li>Accompagner les utilisateurs dans la mise en place d’un service</li></ul></li>
+  </ul>
+</section>
+
+<section class="section wrap">
+  <div class="two">
+    <h2>Ce que j’en retiens</h2>
+    <div class="prose">
+      <p class="about__big">Bien écouter fait gagner plus de temps que chercher vite.</p>
+      <p class="muted">Deux questions reviennent à chaque appel : depuis quand, et qu’est-ce qui a changé ? La réponse oriente souvent le diagnostic avant même d’ouvrir une session à distance.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot deep">
+  <div class="wrap">
+    <div class="foot__in">
+      <h2>Voir les compétences mobilisées</h2>
+      <div class="btns">
+        <a class="btn btn--main" href="missions.html" data-cable><span class="leds" aria-hidden="true"><i></i><i></i></span>Tableau de synthèse</a>
+        <button class="btn btn--line" type="button" data-copy>
+          <span class="swap"><span>Copier le lien du portfolio</span><span aria-live="polite"><svg width="18" height="16" viewBox="0 0 18 16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="tick" d="M2 8.5 7 13 16 2.5"/></svg>Lien copié</span></span>
+        </button>
+      </div>
+    </div>
+    <div class="foot__end">
+      <span>William Largeaut, BTS SIO option SISR, PST&amp;B</span>
+      <span>Version 1, BTS blanc, épreuve E5</span>
+    </div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
