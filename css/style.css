@@ -191,11 +191,11 @@ p { text-wrap: pretty; }
 .hero h1 { font-weight: 800; font-size: min(15.4vw, 31vh, 16.75rem); line-height: .84; letter-spacing: -.06em; }
 .hero h1 span { display: block; }
 .hero h1 span:last-child { text-align: right; padding-right: .04em; }
-.hero__low { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 2.5rem; align-items: start; }
+.hero__low { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 3.2rem; align-items: start; }
 .hero__txt { padding-top: clamp(1.75rem, 4vw, 3.75rem); padding-bottom: 2.5rem; }
 .hero__txt .lede { color: var(--ink); max-width: 27em; margin-bottom: 2.125rem; }
 
-.deck { display: flex; justify-content: center; padding-right: 1.625rem; margin-top: calc(min(15.4vw, 31vh, 16.75rem) * -.13); perspective: 75rem; padding-bottom: 1.5rem; }
+.deck { display: flex; justify-content: center; margin-right: -2.6rem; padding-right: 1.625rem; margin-top: calc(min(15.4vw, 31vh, 16.75rem) * -.13); perspective: 75rem; padding-bottom: 1.5rem; }
 .card {
   --r: 0deg; --y: 0px; --rx: 0deg; --ry: 0deg;
   position: relative; flex: 0 0 auto; width: clamp(11.25rem, 17.6vw, 16.5rem); aspect-ratio: 5/7.1; margin-inline: -0.625rem;
@@ -488,7 +488,7 @@ html.inking::view-transition-image-pair(root) { isolation: auto; }
 @media (max-width: 900px) {
   .hero__low, .about, .row, .head__low, .street__top, .idcard, .two, .ticket-zone, .diag__out, .foot__in { grid-template-columns: minmax(0, 1fr); }
   .head__low { align-items: start; }
-  .deck { margin-top: 0; padding-right: 0; order: 2; }
+  .deck { margin-top: 0; margin-right: 0; padding-right: 0; order: 2; }
   .card { width: min(28.5vw, 15rem); padding: 0.75rem; margin-inline: -0.25rem; border-radius: 0.8125rem; }
   .skill { grid-column: span 12; }
   .skill h3 { margin-top: 1rem; }
