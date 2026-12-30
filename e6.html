@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Épreuve E6 : serveur GLPI sous Linux. William Largeaut</title>
+<meta name="description" content="Épreuve E6, option SISR : fiche de situation et maquette d’un serveur GLPI sous Debian.">
+<meta property="og:title" content="Épreuve E6 : serveur GLPI sous Linux. William Largeaut">
+<meta property="og:description" content="Épreuve E6, option SISR : fiche de situation et maquette d’un serveur GLPI sous Debian.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('theme')}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')</script>
+<link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.bunny.net/css?family=bricolage-grotesque:500,700,800|instrument-sans:400,500,600,700&amp;display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="p-fiche">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="brand" href="index.html">William Largeaut</a>
+    <nav class="nav" id="menu" aria-label="Navigation principale">
+      <a href="index.html"><span class="roll"><span data-t="Accueil">Accueil</span></span></a>
+      <a href="entreprise.html"><span class="roll"><span data-t="Entreprise">Entreprise</span></span></a>
+      <a href="missions.html"><span class="roll"><span data-t="Épreuve E5">Épreuve E5</span></span></a>
+      <a href="e6.html" aria-current="page"><span class="roll"><span data-t="Épreuve E6">Épreuve E6</span></span></a>
+    </nav>
+    <button class="daynight" type="button" aria-label="Changer de thème"><i></i><b></b><b></b><b></b></button>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="contenu">
+<section class="head head--m wrap">
+  <div class="head__top">
+    <h1 class="fit">Un serveur <br>GLPI sous <span class="u">Linux</span></h1>
+    <div class="wires wires--e6" aria-hidden="true">
+      <svg viewBox="0 0 340 180">
+        <path class="w" pathLength="1" d="M0 161C92 161 58 76 152 76"/>
+        <rect class="bx rack" pathLength="1" x="190" y="8" width="140" height="40" rx="8"/>
+        <rect class="bx" x="190" y="56" width="140" height="40" rx="8"/><rect class="fil" x="191" y="57" width="138" height="38" rx="7"/><rect class="ic rack" pathLength="1" x="190" y="56" width="140" height="40" rx="8"/>
+        <rect class="bx rack" pathLength="1" x="190" y="104" width="140" height="40" rx="8"/>
+        <path class="ic rack" pathLength="1" d="M260 144v16M224 160h72"/>
+        <circle class="off" cx="208" cy="28" r="3.500"/><circle class="off" cx="221" cy="28" r="3.500"/><circle class="off" cx="208" cy="124" r="3.500"/><circle class="off" cx="221" cy="124" r="3.500"/>
+        <path class="ic rack" pathLength="1" d="M252 28h62M252 124h62"/>
+        <circle class="led late" style="--d:1.85s" cx="214" cy="76" r="3.500"/><circle class="led act" cx="227" cy="76" r="3.500"/>
+        <path class="ic on late" style="--d:1.95s" d="M252 76h62"/>
+        <g class="plug"><rect class="fil" x="146" y="69" width="18" height="14" rx="3"/><rect class="bx" x="162" y="65" width="30" height="22" rx="3"/><path class="ic" d="M168 76h12M186 70v12"/></g>
+      </svg>
+    </div>
+  </div>
+  <div class="head__low">
+    <p class="lede">Épreuve E6, administration des systèmes et des réseaux. J’installe un serveur de tickets et d’inventaire, puis je le modifie devant le jury en 30 minutes.</p>
+    <dl class="facts">
+      <div><dt>Épreuve</dt><dd>E6, option SISR</dd></div>
+      <div><dt>Format</dt><dd>1 situation, 30 minutes de modifications</dd></div>
+      <div><dt>Maquette</dt><dd>En préparation, janvier 2027</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="diag deep lab" style="margin-top:clamp(3rem,6vw,5.25rem)">
+  <div class="wrap">
+    <h2>La maquette</h2>
+    <p class="lede">Tout tient dans un ordinateur portable et fonctionne sans Internet. Choisissez un échange pour suivre son trajet.</p>
+    <div class="lab__scroll" tabindex="0" role="img" aria-label="Schéma : un poste client en 192.168.56.1 relié par un réseau privé au serveur srv-glpi en 192.168.56.10, qui contient Apache, GLPI, MariaDB et un dossier de sauvegardes. Le serveur sort vers Internet par une seconde carte réseau, uniquement pour ses mises à jour.">
+      <svg viewBox="0 0 1000 416" aria-hidden="true">
+        <rect class="zone" x="8" y="96" width="984" height="312" rx="22"/><text class="z" x="32" y="128">Ordinateur portable</text>
+        <rect class="zone zone--in" data-f="maj" x="510" y="140" width="458" height="246" rx="16"/><text class="z" x="532" y="170">Machine virtuelle srv‑glpi, Debian 13</text>
+        <path class="w" d="M208 262H300"/><path class="w" d="M408 262H552"/><path class="w" d="M656 262H706"/><path class="w" d="M810 262H852"/><path class="w" d="M902 298V345H760"/><path class="w w--dash" d="M882 140V74"/>
+        <path class="live" data-f="ticket inventaire" pathLength="1" d="M208 262H300"/><path class="live" data-f="ticket inventaire" pathLength="1" d="M408 262H552"/><path class="live" data-f="ticket inventaire" pathLength="1" d="M656 262H706"/><path class="live" data-f="ticket inventaire" pathLength="1" d="M810 262H852"/><path class="live" data-f="sauvegarde" pathLength="1" d="M902 298V345H760"/><path class="live" data-f="maj" pathLength="1" d="M882 140V74"/>
+        <g class="n" data-f="ticket inventaire"><rect x="48" y="222" width="160" height="80" rx="14"/><text x="128" y="256">Poste client</text><text class="s" x="128" y="280">192.168.56.1</text></g>
+        <g class="n" data-f="ticket inventaire"><rect x="300" y="230" width="108" height="64" rx="14"/><text x="354" y="258">Réseau</text><text class="s" x="354" y="280">privé</text></g>
+        <g class="n" data-f="ticket inventaire"><rect x="552" y="226" width="104" height="72" rx="12"/><text x="604" y="256">Apache</text><text class="s" x="604" y="280">port 80</text></g>
+        <g class="n" data-f="ticket inventaire"><rect x="706" y="226" width="104" height="72" rx="12"/><text x="758" y="256">GLPI</text><text class="s" x="758" y="280">PHP</text></g>
+        <g class="n" data-f="ticket inventaire sauvegarde"><rect x="852" y="226" width="100" height="72" rx="12"/><text x="902" y="256">MariaDB</text><text class="s" x="902" y="280">base</text></g>
+        <g class="n" data-f="sauvegarde"><rect x="552" y="324" width="208" height="42" rx="12"/><text x="656" y="351">Sauvegardes</text></g>
+        <g class="n" data-f="maj"><rect x="812" y="16" width="140" height="58" rx="14"/><text x="882" y="51">Internet</text></g>
+      </svg>
+    </div>
+    <div class="tabs tabs--4" role="tablist" aria-label="Échanges dans la maquette">
+      <button role="tab" type="button" data-f="ticket">Créer un ticket</button><button role="tab" type="button" data-f="inventaire">Envoyer un inventaire</button><button role="tab" type="button" data-f="sauvegarde">Sauvegarder</button><button role="tab" type="button" data-f="maj">Mettre à jour</button>
+    </div>
+    <div class="diag__out" role="tabpanel"><div><h3>Un utilisateur crée un ticket</h3><p>Le navigateur interroge Apache sur le port 80. GLPI enregistre la demande dans la base MariaDB.</p></div><div class="why"><b>Comment je le vérifie</b><p>Le ticket apparaît chez le technicien, avec sa catégorie et sa priorité.</p></div></div>
+    <div class="diag__out" role="tabpanel" hidden><div><h3>Le poste envoie son inventaire</h3><p>L’agent GLPI installé sur Windows décrit la machine : modèle, numéro de série, logiciels. Il transmet le tout au serveur.</p></div><div class="why"><b>Comment je le vérifie</b><p>Le poste apparaît dans le parc avec la date de son dernier inventaire.</p></div></div>
+    <div class="diag__out" role="tabpanel" hidden><div><h3>La sauvegarde part chaque nuit</h3><p>Un script copie la base et les fichiers, puis supprime les copies de plus de 7 jours.</p></div><div class="why"><b>Comment je le vérifie</b><p>Je supprime un ticket, je restaure la base et le ticket revient.</p></div></div>
+    <div class="diag__out" role="tabpanel" hidden><div><h3>Le serveur se met à jour</h3><p>Une seconde carte réseau donne accès à Internet, pour les mises à jour de Debian et de GLPI.</p></div><div class="why"><b>Pourquoi deux cartes ?</b><p>Le jour de l’épreuve, la maquette fonctionne même sans connexion.</p></div></div>
+  </div>
+</section>
+
+<section class="section wrap sheet" id="fiche">
+  <div class="sheet__top">
+    <h2>Fiche de situation</h2>
+    <div class="btns"><button class="btn btn--line" type="button" data-print>Imprimer la fiche</button></div>
+  </div>
+  <p class="muted sheet__ref">Structure de la fiche descriptive de réalisation professionnelle, épreuve E6, option SISR.</p>
+  <div class="sheet__cols">
+    <h3>Recto</h3>
+    <dl class="kv">
+      <div><dt>Réalisation</dt><dd>N° 1</dd></div>
+      <div><dt>Nom, prénom</dt><dd>Largeaut William</dd></div>
+      <div class="only-print"><dt>N° candidat, date</dt><dd>........................................</dd></div>
+      <div><dt>Organisation support</dt><dd>PST&amp;B. Maquette inspirée des besoins d’un service support.</dd></div>
+      <div><dt>Intitulé</dt><dd>Mise en place d’un serveur de gestion de parc et de tickets GLPI sous Linux</dd></div>
+      <div><dt>Période, lieu</dt><dd>Janvier 2027, Paris</dd></div>
+      <div><dt>Modalité</dt><dd>Seul</dd></div>
+      <div><dt>Compétences travaillées</dt><dd><ul class="sites"><li>Concevoir une solution d’infrastructure réseau</li><li>Installer, tester et déployer une solution d’infrastructure réseau</li><li>Exploiter, dépanner et superviser une solution d’infrastructure réseau</li></ul></dd></div>
+      <div><dt>Conditions de réalisation</dt><dd><ul class="sites"><li><b>Besoin :</b> un point d’entrée unique pour les demandes et un inventaire à jour.</li><li><b>Ressources fournies :</b> un ordinateur portable avec 16 Go de mémoire.</li><li><b>Résultats attendus :</b> un service accessible depuis le poste client, des accès limités au réseau de la maquette, des données sauvegardées et restaurables.</li></ul></dd></div>
+      <div><dt>Ressources utilisées</dt><dd><ul class="sites"><li><b>Matériel :</b> ordinateur portable, carte réseau virtuelle privée 192.168.56.0/24.</li><li><b>Logiciels :</b> VirtualBox, Debian 13, Apache, PHP 8.4, MariaDB, GLPI 12, agent GLPI.</li><li><b>Documentation :</b> <a href="https://glpi-install.readthedocs.io/" target="_blank" rel="noopener">guide d’installation officiel de GLPI</a>.</li></ul></dd></div>
+      <div><dt>Accès aux productions</dt><dd>wl-fofo.github.io/portfolio/e6.html, et la machine virtuelle présentée le jour de l’épreuve.</dd></div>
+    </dl>
+    <h3>Verso</h3>
+    <div>
+      <ol class="how">
+        <li><b>Préparer le serveur.</b> Debian 13 sans interface graphique, deux cartes réseau, adresse fixe 192.168.56.10.</li>
+        <li><b>Installer les services.</b> Apache, PHP et MariaDB, avec une base et un compte réservés à GLPI.</li>
+        <li><b>Ranger GLPI proprement.</b> Le site web ne publie que le dossier <code>public</code>. La configuration, les données et les journaux sont séparés du code.</li>
+        <li><b>Fermer ce qui doit l’être.</b> Pare-feu limité au réseau de la maquette, mots de passe par défaut remplacés, comptes inutiles désactivés.</li>
+        <li><b>Organiser le support.</b> Catégories, groupes, profils et délais de résolution.</li>
+        <li><b>Inventorier.</b> L’agent GLPI du poste client remonte la machine dans le parc.</li>
+        <li><b>Sauvegarder.</b> Copie automatique chaque nuit, avec un essai de restauration.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="section wrap">
+  <h2>Modifier en 30 minutes</h2>
+  <p class="muted" style="margin-top:1.125rem;max-width:58ch">Un temps court demande une méthode. Je garde toujours de quoi revenir en arrière.</p>
+  <ol class="time time--30">
+    <li><b>0 min</b><p>Reformuler la demande. Prendre un instantané de la machine.</p></li>
+    <li><b>5 min</b><p>Faire la modification, une chose à la fois, en notant chaque commande.</p></li>
+    <li><b>20 min</b><p>Tester depuis le poste client, avec un compte normal.</p></li>
+    <li><b>27 min</b><p>Montrer la preuve et résumer.</p></li>
+  </ol>
+</section>
+
+<section class="section wrap">
+  <h2>Les modifications que je travaille</h2>
+  <dl class="rows">
+    <div class="row"><dt>Router les tickets</dt><dd>Créer une catégorie et une règle qui l’attribue au bon groupe. Preuve : un ticket de test arrive directement chez ce groupe.</dd></div>
+    <div class="row"><dt>Limiter un accès</dt><dd>Créer un technicien avec les seuls droits utiles. Preuve : connecté avec son compte, il ne voit pas la configuration.</dd></div>
+    <div class="row"><dt>Fixer un délai</dt><dd>Ajouter un délai de résolution aux tickets urgents. Preuve : l’échéance s’affiche sur un nouveau ticket.</dd></div>
+    <div class="row"><dt>Changer l’adresse du serveur</dt><dd>Modifier l’adresse IP et tout ce qui en dépend. Preuve : le site répond et l’agent envoie toujours son inventaire.</dd></div>
+    <div class="row"><dt>Filtrer le réseau</dt><dd>N’autoriser qu’un seul poste à joindre le site. Preuve : la règle s’affiche, et une adresse non autorisée est refusée.</dd></div>
+    <div class="row"><dt>Restaurer une sauvegarde</dt><dd>Récupérer un ticket supprimé par erreur. Preuve : le ticket est de nouveau visible.</dd></div>
+  </dl>
+</section>
+</main>
+
+<footer class="foot deep">
+  <div class="wrap">
+    <div class="foot__in">
+      <h2>Revoir les missions en entreprise</h2>
+      <div class="btns">
+        <a class="btn btn--main" href="missions.html"><span class="leds" aria-hidden="true"><i></i><i></i></span>Épreuve E5</a>
+        <button class="btn btn--line" type="button" data-copy>
+          <span class="swap"><span>Copier le lien du portfolio</span><span aria-live="polite"><svg width="18" height="16" viewBox="0 0 18 16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="tick" d="M2 8.5 7 13 16 2.5"/></svg>Lien copié</span></span>
+        </button>
+      </div>
+    </div>
+    <div class="foot__end">
+      <span>William Largeaut, BTS SIO option SISR, PST&amp;B</span>
+      <span>Version 2, BTS blanc de janvier 2027</span>
+    </div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

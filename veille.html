@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille : l’IA dans le support. William Largeaut</title>
+<meta name="description" content="Veille technologique : l’intelligence artificielle dans le support informatique, ses apports, ses risques et ses règles.">
+<meta property="og:title" content="Veille : l’IA dans le support. William Largeaut">
+<meta property="og:description" content="Veille technologique : l’intelligence artificielle dans le support informatique, ses apports, ses risques et ses règles.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('theme')}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')</script>
+<link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.bunny.net/css?family=bricolage-grotesque:500,700,800|instrument-sans:400,500,600,700&amp;display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="brand" href="index.html">William Largeaut</a>
+    <nav class="nav" id="menu" aria-label="Navigation principale">
+      <a href="index.html"><span class="roll"><span data-t="Accueil">Accueil</span></span></a>
+      <a href="entreprise.html"><span class="roll"><span data-t="Entreprise">Entreprise</span></span></a>
+      <a href="missions.html" aria-current="page"><span class="roll"><span data-t="Épreuve E5">Épreuve E5</span></span></a>
+      <a href="e6.html"><span class="roll"><span data-t="Épreuve E6">Épreuve E6</span></span></a>
+    </nav>
+    <button class="daynight" type="button" aria-label="Changer de thème"><i></i><b></b><b></b><b></b></button>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="contenu">
+<section class="head head--m wrap">
+  <a class="back" href="missions.html"><svg class="arrow" viewBox="0 0 22 16" aria-hidden="true"><path d="M2 8h17M13 2l6 6-6 6"/></svg> Épreuve E5</a>
+  <div class="head__top">
+    <h1>L’IA dans le support</h1>
+    <svg class="art" viewBox="0 0 130 140" aria-hidden="true"><circle pathLength="1" cx="65" cy="70" r="54"/><circle pathLength="1" cx="65" cy="70" r="35"/><circle pathLength="1" cx="65" cy="70" r="16"/><path pathLength="1" class="y turn" d="M65 70 88 21a54 54 0 0 1 27 29z"/><path pathLength="1" d="M65 6v10M65 124v10M1 70h10M119 70h10"/><circle pathLength="1" class="y" cx="42" cy="92" r="6"/><circle pathLength="1" cx="36" cy="50" r="4"/></svg>
+  </div>
+  <div class="head__low">
+    <p class="lede">Ma question de veille : l’intelligence artificielle peut-elle aider un technicien sans mettre les données de l’entreprise en danger ?</p>
+    <dl class="facts">
+      <div><dt>Période</dt><dd>De juillet 2024 à aujourd’hui</dd></div>
+      <div><dt>Sources</dt><dd>7 publications retenues</dd></div>
+      <div><dt>Mise à jour</dt><dd>30 décembre 2026</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section wrap">
+  <div class="two">
+    <h2>Pourquoi ce sujet</h2>
+    <div class="prose">
+      <p class="about__big">Je traite des tickets en entreprise, et je me sers déjà de l’IA au travail.</p>
+      <p class="muted">Elle m’a aidé à écrire <a href="mission-postes.html#ecrans">le script qui recense les écrans du parc</a>. Je voulais savoir jusqu’où aller : ce qu’elle apporte vraiment, et ce qu’il ne faut jamais lui confier.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section wrap">
+  <h2>Ma réponse aujourd’hui</h2>
+  <p class="lede" style="margin-top:1.375rem;color:var(--ink)">Oui, à trois conditions : l’entreprise choisit l’outil, les données sensibles restent dehors, un technicien relit.</p>
+  <ul class="three">
+    <li><h3>Ce qu’elle apporte</h3><p>Résumer un long échange, proposer une catégorie, retrouver un ticket semblable, aider à écrire un script.</p></li>
+    <li><h3>Ce qu’elle ne remplace pas</h3><p>Aller voir l’utilisateur. Dans <a href="mission-support.html">mon ticket sur les lenteurs</a>, le texte parlait de connexion. La cause était une page trop lourde.</p></li>
+    <li><h3>Ce que je m’impose</h3><p>Aucun nom, mot de passe ou adresse dans une question. Je relis un script et je le teste avant de le déployer.</p></li>
+  </ul>
+</section>
+
+<section class="diag deep">
+  <div class="wrap">
+    <div class="mask">
+      <div>
+        <h2>Peut-on coller ce ticket dans une IA ?</h2>
+        <p class="lede">Pas tel quel. Masquez ce qui identifie une personne, une machine ou un accès, en touchant chaque élément.</p>
+        <p class="mask__state" aria-live="polite"></p>
+        <div class="btns"><button class="btn btn--line" type="button" data-mask-all>Tout masquer</button></div>
+      </div>
+      <article class="mask__card">
+        <div class="ticket__top"><span>Ticket fictif</span></div>
+        <p>« Bonjour, je suis <button type="button" data-k="nom">Claire Martin</button>, du service location. Mon ordinateur <button type="button" data-k="poste">PC‑LOC‑042</button> n’ouvre plus le dossier de <button type="button" data-k="locataire">M. Bernard</button> depuis ce matin. L’adresse affichée est <button type="button" data-k="adresse IP">10.20.4.87</button>. Si besoin, mon mot de passe est <button type="button" data-k="mot de passe">Soleil2026!</button> et je suis joignable au <button type="button" data-k="téléphone">01 99 00 12 34</button>. Merci ! »</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section wrap">
+  <h2>Mes sources</h2>
+  <p class="muted" style="margin-top:1.125rem;max-width:62ch">Pour chaque source, je note ce que j’en retiens et la confiance que je lui accorde.</p>
+  <div class="filter" role="group" aria-label="Filtrer les sources">
+    <button type="button" aria-pressed="true" data-f="">Tout</button><button type="button" aria-pressed="false" data-f="apport">Ce que ça apporte</button><button type="button" aria-pressed="false" data-f="risque">Les risques</button><button type="button" aria-pressed="false" data-f="regle">Les règles</button>
+  </div>
+  <ol class="reads">
+    <li data-t="apport"><time datetime="2026-11-27">27 nov. 2026</time><div><h3><a href="https://www.it-connect.tech/glpi-ai-how-ai-can-help-your-technicians-every-day/" target="_blank" rel="noopener">GLPI AI: How AI Can Help Your Technicians Every Day</a></h3><p>Un module officiel de GLPI résume un ticket, propose une catégorie et une urgence, et retrouve les tickets semblables. Le contenu part chez le fournisseur d’IA choisi, sauf si l’entreprise héberge elle-même le modèle.</p><p class="trust"><b>IT‑Connect.</b> Site technique spécialisé.</p></div></li>
+    <li data-t="regle"><time datetime="2026-08-17">17 août 2026</time><div><h3><a href="https://www.cnil.fr/fr/entree-en-vigueur-du-reglement-europeen-sur-lia-les-premieres-questions-reponses-de-la-cnil" target="_blank" rel="noopener">Règlement européen sur l’IA : les questions‑réponses de la CNIL</a></h3><p>Des obligations de transparence s’appliquent à certains systèmes depuis le 2 août 2026. Les règles sur les systèmes à haut risque de l’annexe III arriveront le 2 décembre 2027.</p><p class="trust"><b>CNIL.</b> Autorité publique, page mise à jour à cette date.</p></div></li>
+    <li data-t="apport"><time datetime="2026-04-03">3 avril 2026</time><div><h3><a href="https://www.channeldive.com/news/ai-cuts-through-it-helpdesk-logjams/816534/" target="_blank" rel="noopener">AI cuts through IT helpdesk logjams</a></h3><p>Sur plus de 50 000 tickets étudiés, ceux qui sont automatisés à 75 % ou plus sont résolus en 4,4 heures en moyenne, contre environ trois jours sans automatisation.</p><p class="trust"><b>Channel Dive.</b> À lire avec prudence : l’étude vient de Fixify, qui vend ce type d’outil.</p></div></li>
+    <li data-t="risque"><time datetime="2026-02-04">4 février 2026</time><div><h3><a href="https://www.lemondeinformatique.fr/actualites/lire-l-anssi-livre-son-bilan-de-la-menace-ia-en-2025-99262.html" target="_blank" rel="noopener">L’Anssi livre son bilan de la menace IA en 2025</a></h3><p>Aucun système d’IA connu ne mène seul une attaque complète. Mais les attaquants s’en servent déjà pour tromper leurs victimes. Le support doit donc s’attendre à des messages piégés plus crédibles.</p><p class="trust"><b>Le Monde Informatique.</b> Presse spécialisée, d’après un rapport de l’ANSSI.</p></div></li>
+    <li data-t="risque"><time datetime="2025-09-06">6 sept. 2025</time><div><h3><a href="https://arxiv.org/abs/2509.10540" target="_blank" rel="noopener">EchoLeak: The First Real‑World Zero‑Click Prompt Injection Exploit in a Production LLM System</a></h3><p>Un e‑mail piégé pouvait faire sortir des données de Microsoft 365 Copilot, sans aucun clic. La faille, corrigée depuis, porte la référence CVE‑2025‑32711. Un ticket est aussi un texte écrit par quelqu’un d’autre : une IA qui le lit peut être trompée de la même façon.</p><p class="trust"><b>P. Reddy et A. Gujral, arXiv.</b> Article de recherche.</p></div></li>
+    <li data-t="regle"><time datetime="2025-05-05">5 mai 2025</time><div><h3><a href="https://www.solutions-numeriques.com/securiser-lia-generative-les-35-recommandations-de-lanssi/" target="_blank" rel="noopener">Sécuriser l’IA générative : les 35 recommandations de l’ANSSI</a></h3><p>Pas d’IA grand public pour un usage professionnel avec des données sensibles (recommandation 34). Tout code généré par une IA doit être contrôlé (recommandation 30).</p><p class="trust"><b>Solutions Numériques.</b> Presse spécialisée, d’après le guide de l’ANSSI.</p></div></li>
+    <li data-t="regle"><time datetime="2024-07-18">18 juillet 2024</time><div><h3><a href="https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative" target="_blank" rel="noopener">Les questions‑réponses de la CNIL sur l’utilisation d’un système d’IA générative</a></h3><p>Former les utilisateurs, vérifier les réponses, et ne saisir ni donnée personnelle ni donnée confidentielle dans un service grand public.</p><p class="trust"><b>CNIL.</b> Autorité publique.</p></div></li>
+  </ol>
+</section>
+
+<section class="section wrap">
+  <div class="two">
+    <h2>Comment je trie</h2>
+    <div>
+      <ul>
+        <li>Qui parle : une autorité publique, la presse, un chercheur ou un vendeur ?</li>
+        <li>De quand date l’information ? Sur ce sujet, un an suffit à la rendre fausse.</li>
+        <li>Une autre source dit-elle la même chose ?</li>
+        <li>Est-ce que cela change ma façon de travailler ?</li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot deep">
+  <div class="wrap">
+    <div class="foot__in">
+      <h2>La suite : l’épreuve E6</h2>
+      <div class="btns">
+        <a class="btn btn--main" href="e6.html"><span class="leds" aria-hidden="true"><i></i><i></i></span>Serveur GLPI</a>
+        <button class="btn btn--line" type="button" data-copy>
+          <span class="swap"><span>Copier le lien du portfolio</span><span aria-live="polite"><svg width="18" height="16" viewBox="0 0 18 16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="tick" d="M2 8.5 7 13 16 2.5"/></svg>Lien copié</span></span>
+        </button>
+      </div>
+    </div>
+    <div class="foot__end">
+      <span>William Largeaut, BTS SIO option SISR, PST&amp;B</span>
+      <span>Version 2, BTS blanc de janvier 2027</span>
+    </div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

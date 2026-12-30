@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mission 1 : préparer un poste de travail. William Largeaut</title>
-<meta name="description" content="Préparation d'un poste de travail chez Elogie-Siemp : matériel, système, réseau et comptes, logiciels, remise.">
+<title>Mission 1 : préparer un poste de travail. William Largeaut</title>
+<meta name="description" content="Préparation des postes de travail chez Elogie-Siemp : compte, logiciels, reprise manuelle et recensement automatique des écrans.">
 <meta property="og:title" content="Mission 1 : préparer un poste de travail. William Largeaut">
-<meta property="og:description" content="Préparation d'un poste de travail chez Elogie-Siemp : matériel, système, réseau et comptes, logiciels, remise.">
+<meta property="og:description" content="Préparation des postes de travail chez Elogie-Siemp : compte, logiciels, reprise manuelle et recensement automatique des écrans.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -23,7 +23,8 @@
     <nav class="nav" id="menu" aria-label="Navigation principale">
       <a href="index.html"><span class="roll"><span data-t="Accueil">Accueil</span></span></a>
       <a href="entreprise.html"><span class="roll"><span data-t="Entreprise">Entreprise</span></span></a>
-      <a href="missions.html" aria-current="page"><span class="roll"><span data-t="Missions E5">Missions E5</span></span></a>
+      <a href="missions.html" aria-current="page"><span class="roll"><span data-t="Épreuve E5">Épreuve E5</span></span></a>
+      <a href="e6.html"><span class="roll"><span data-t="Épreuve E6">Épreuve E6</span></span></a>
     </nav>
     <button class="daynight" type="button" aria-label="Changer de thème"><i></i><b></b><b></b><b></b></button>
     <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
@@ -32,10 +33,13 @@
 
 <main id="contenu">
 <section class="head head--m wrap">
-  <a class="back" href="missions.html"><svg class="arrow" viewBox="0 0 22 16" aria-hidden="true"><path d="M2 8h17M13 2l6 6-6 6"/></svg> Toutes les missions</a>
-  <h1>Préparer un poste de travail</h1>
+  <a class="back" href="missions.html"><svg class="arrow" viewBox="0 0 22 16" aria-hidden="true"><path d="M2 8h17M13 2l6 6-6 6"/></svg> Épreuve E5</a>
+  <div class="head__top">
+    <h1>Préparer un poste de travail</h1>
+    <svg class="art" viewBox="0 0 130 140" aria-hidden="true"><path pathLength="1" d="M65 78 122 104 65 132 8 104z"/><path pathLength="1" d="m50 104 15-7 15 7-15 7z"/><path pathLength="1" d="M8 80l57 27 57-27M8 80l57-27 57 27"/><path pathLength="1" class="y" d="M65 30 122 56 65 83 8 56z"/><path pathLength="1" d="M8 32 65 6l57 26-57 27z"/><path pathLength="1" d="m44 32 21-10 21 10-21 10z"/></svg>
+  </div>
   <div class="head__low">
-    <p class="lede">Remettre à un collaborateur un ordinateur prêt à l’emploi : il l’ouvre, se connecte et travaille.</p>
+    <p class="lede">Un collaborateur arrive, ou son ordinateur a plus de cinq ans. Je prépare le nouveau poste, j’ajoute les logiciels de son service et je le lui remets.</p>
     <dl class="facts">
       <div><dt>Cadre</dt><dd>Alternance chez Elogie‑Siemp</dd></div>
       <div><dt>Mon rôle</dt><dd>Technicien informatique</dd></div>
@@ -49,14 +53,15 @@
     <h2>Contexte et besoin</h2>
     <div>
       <div class="prose">
-        <p>Un collaborateur qui arrive, ou dont l’ordinateur doit être remplacé, a besoin d’un poste complet dès le premier jour. Un oubli se voit tout de suite : session qui ne s’ouvre pas, logiciel absent, imprimante introuvable.</p>
+        <p>Elogie‑Siemp remplace ses ordinateurs de plus de cinq ans. Ces remplacements s’ajoutent aux arrivées : il y a régulièrement des postes à préparer.</p>
+        <p>Les machines nous parviennent déjà configurées. Un outil de déploiement dans le cloud installe le système et les réglages de l’entreprise. Cette partie est gérée par l’équipe et je n’y interviens pas : mon travail commence quand j’allume l’ordinateur.</p>
       </div>
-      <h3 style="margin:2.25rem 0 1.125rem">Le poste remis doit être</h3>
+      <h3 style="margin:2.25rem 0 1.125rem">Ce que je prends en charge</h3>
       <ul>
-        <li>identifié et attribué à une personne</li>
-        <li>à jour, avec le système et les logiciels de l’entreprise</li>
-        <li>relié au réseau, avec les seuls accès utiles à la fonction</li>
-        <li>testé avant la remise</li>
+        <li>contrôler que la configuration de l’entreprise est bien présente</li>
+        <li>préparer le compte de la personne qui va utiliser le poste</li>
+        <li>installer les applications propres à son service</li>
+        <li>reprendre à la main les postes qui ont perdu leur configuration</li>
       </ul>
     </div>
   </div>
@@ -75,11 +80,11 @@
       </div>
     </div>
     <ol class="steps">
-      <li><h3>1. Le matériel</h3><p>Vérifier l’état de la machine : écran, clavier, batterie, ports, chargeur. Relever le modèle et le numéro de série pour savoir quel appareil est remis, et à qui.</p></li>
-      <li><h3>2. Le système</h3><p>Installer le système à partir de l’image de référence de l’entreprise. Passer ensuite les mises à jour et contrôler les pilotes, pour partir d’une base identique d’un poste à l’autre.</p></li>
-      <li><h3>3. Le réseau et les comptes</h3><p>Relier le poste au réseau et l’intégrer au domaine. L’utilisateur reçoit les droits prévus pour sa fonction, et rien de plus.</p></li>
-      <li><h3>4. Les logiciels</h3><p>Ajouter la bureautique, la messagerie et les applications du service. Vérifier que chacune s’ouvre, et que l’imprimante répond.</p></li>
-      <li><h3>5. La remise</h3><p>Ouvrir la session avec le collaborateur, lui montrer l’essentiel et répondre à ses questions. Il repart en sachant comment joindre le support.</p></li>
+      <li><h3>1. Le matériel</h3><p>J’allume la machine et je vérifie l’écran, le clavier, la batterie et le chargeur. Le numéro de série dit quel appareil est remis, et à qui.</p></li>
+      <li><h3>2. Le système</h3><p>Il est déjà installé, avec les réglages et les logiciels communs à toute l’entreprise. Je contrôle que cette préparation est complète avant d’aller plus loin.</p></li>
+      <li><h3>3. Le compte et le réseau</h3><p>Je prépare le compte du nouvel arrivant, ou de la personne dont l’ordinateur est remplacé. Le poste rejoint seul le Wi‑Fi grâce à son certificat.</p></li>
+      <li><h3>4. Les logiciels du service</h3><p>Certains métiers ont besoin d’outils en plus : la suite Adobe pour la communication, des logiciels de dessin pour les architectes. Je les installe au cas par cas.</p></li>
+      <li><h3>5. La remise</h3><p>J’ouvre la session avec le collaborateur, je lui montre l’essentiel et je réponds à ses questions. Il repart en sachant comment joindre le support.</p></li>
     </ol>
   </div>
 </section>
@@ -89,12 +94,12 @@
     <div><h2>Contrôler avant de remettre</h2><p class="muted" style="margin-top:1.125rem;max-width:36ch">La liste de vérification d’un poste. Elle se coche.</p></div>
     <div>
       <ul class="plain check">
+        <li><label><input type="checkbox"><span class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 5 5 9-11"/></svg></span>La configuration de l’entreprise est présente</label></li>
         <li><label><input type="checkbox"><span class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 5 5 9-11"/></svg></span>La session de l’utilisateur s’ouvre</label></li>
-        <li><label><input type="checkbox"><span class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 5 5 9-11"/></svg></span>Le système est à jour</label></li>
         <li><label><input type="checkbox"><span class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 5 5 9-11"/></svg></span>Le réseau filaire et le Wi‑Fi fonctionnent</label></li>
         <li><label><input type="checkbox"><span class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 5 5 9-11"/></svg></span>La messagerie envoie et reçoit</label></li>
         <li><label><input type="checkbox"><span class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 5 5 9-11"/></svg></span>Les logiciels du service s’ouvrent</label></li>
-        <li><label><input type="checkbox"><span class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 5 5 9-11"/></svg></span>L’imprimante imprime une page de test</label></li>
+        <li><label><input type="checkbox"><span class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 5 5 9-11"/></svg></span>L’affichage fonctionne avec la station d’accueil</label></li>
         <li><label><input type="checkbox"><span class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 5 5 9-11"/></svg></span>Le numéro de série est enregistré</label></li>
       </ul>
       <p class="state" aria-live="polite"><i aria-hidden="true"></i><span></span></p>
@@ -102,11 +107,64 @@
   </div>
 </section>
 
+<section class="diag deep">
+  <div class="wrap">
+    <h2>Quand le poste arrive vide</h2>
+    <p class="lede">Certains ordinateurs ont été réinitialisés depuis leur BIOS et ont perdu leur configuration. Je les reprends à la main, dans un ordre précis.</p>
+    <div class="path" aria-hidden="true">
+      <svg viewBox="0 0 1000 150">
+        <path class="wire" d="M100 75c50 50 150 50 200 0s150-50 200 0 150 50 200 0 150-50 200 0"/>
+        <path class="live" pathLength="1" d="M100 75c50 50 150 50 200 0s150-50 200 0 150 50 200 0 150-50 200 0"/>
+        <g class="node"><rect x="62" y="37" width="76" height="76" rx="16"/><path d="M80 58h40v27H80zM74 94h52M95 66l10 10M105 66 95 76"/></g>
+        <g class="node"><rect x="262" y="37" width="76" height="76" rx="16"/><path d="M288 68h24v28h-24zM292 68V54h16v14M297 60h.1M303 60h.1"/></g>
+        <g class="node"><rect x="462" y="37" width="76" height="76" rx="16"/><path d="M484 92V64h32v28zM491 64v8M497 64v8M503 64v8M509 64v8M492 92v-8h16v8"/></g>
+        <g class="node"><rect x="662" y="37" width="76" height="76" rx="16"/><path d="M680 62h40M680 75h40M680 88h40"/><circle cx="692" cy="62" r="4.500"/><circle cx="708" cy="75" r="4.500"/><circle cx="696" cy="88" r="4.500"/></g>
+        <g class="node"><rect x="862" y="37" width="76" height="76" rx="16"/><path d="M878 70c12-12 32-12 44 0M885 79c8-8 22-8 30 0M892 87c4-4 12-4 16 0M900 94h.1"/></g>
+      </svg>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Étapes de la reprise">
+      <button role="tab" type="button">Constat</button><button role="tab" type="button">Clé USB</button><button role="tab" type="button">Câble</button><button role="tab" type="button">Configuration</button><button role="tab" type="button">Wi‑Fi</button>
+    </div>
+    <div class="diag__out" role="tabpanel"><div><h3>La configuration a disparu</h3><p>Le poste démarre, mais rien de l’entreprise n’est là : ni ses réglages, ni ses logiciels.</p></div><div class="why"><b>Pourquoi ?</b><p>La réinitialisation a effacé la préparation d’origine, et le déploiement automatique ne l’a pas remise.</p></div></div>
+    <div class="diag__out" role="tabpanel" hidden><div><h3>Je réinstalle avec une clé</h3><p>Je démarre l’ordinateur sur une clé USB et je réinstalle le système à la main.</p></div><div class="why"><b>Pourquoi ?</b><p>La clé ne dépend pas du réseau. Elle reste utilisable quand l’automatisme a échoué.</p></div></div>
+    <div class="diag__out" role="tabpanel" hidden><div><h3>Je branche un câble Ethernet</h3><p>Toute la suite de la configuration se fait en filaire.</p></div><div class="why"><b>Pourquoi pas le Wi‑Fi ?</b><p>Il demande un certificat que la machine n’a pas encore. Sans câble, elle ne pourrait pas aller le chercher.</p></div></div>
+    <div class="diag__out" role="tabpanel" hidden><div><h3>La configuration remonte</h3><p>Par le câble, le poste récupère la configuration réseau de l’entreprise.</p></div><div class="why"><b>Pourquoi attendre cette étape ?</b><p>Le poste redevient identique aux autres, sans réglage saisi de mémoire.</p></div></div>
+    <div class="diag__out" role="tabpanel" hidden><div><h3>Le certificat arrive, le Wi‑Fi suit</h3><p>Le poste a reçu son certificat. Je débranche le câble : il se connecte seul.</p></div><div class="why"><b>À quoi sert le certificat ?</b><p>Il prouve que la machine appartient à l’entreprise. Personne n’a de mot de passe Wi‑Fi à taper, ni à partager.</p></div></div>
+  </div>
+</section>
+
+<section class="section wrap" id="ecrans">
+  <div class="two">
+    <h2>Savoir quel écran est sur quel bureau</h2>
+    <div class="prose">
+      <p>Chaque écran a un numéro de série. Le relever à la main, bureau par bureau, prend du temps, et l’information vieillit vite.</p>
+      <p>J’ai participé à l’automatisation de ce relevé avec un script PowerShell, écrit avec l’aide d’une IA.</p>
+    </div>
+  </div>
+  <ol class="time time--4">
+    <li><b>Envoyer</b><p>L’outil de gestion des postes exécute le script sur tous les ordinateurs du parc.</p></li>
+    <li><b>Lire</b><p>Chaque ordinateur relève les écrans qui lui sont reliés, avec ou sans station d’accueil.</p></li>
+    <li><b>Regrouper</b><p>Les numéros de série sont écrits dans un fichier CSV.</p></li>
+    <li><b>Attribuer</b><p>L’inventaire se met à jour : chaque écran est rattaché à une personne.</p></li>
+  </ol>
+  <figure class="code">
+<pre class="cmd">Get-CimInstance -Namespace root\wmi -ClassName WmiMonitorID | ForEach-Object {
+  [pscustomobject]@{
+    Poste       = $env:COMPUTERNAME
+    Modele      = -join [char[]]($_.UserFriendlyName -ne 0)
+    NumeroSerie = -join [char[]]($_.SerialNumberID -ne 0)
+  }
+} | <span>Export-Csv</span> ecrans.csv -NoTypeInformation -Encoding UTF8</pre>
+    <figcaption>Le principe de la lecture, en version simplifiée et sans donnée de l’entreprise. Windows stocke ces textes sous forme de nombres : la ligne <code>[char[]]</code> les reconvertit en lettres.</figcaption>
+  </figure>
+</section>
+
 <section class="section wrap">
   <h2>Compétences mobilisées</h2>
   <ul class="comp">
     <li><h3>Gérer le patrimoine informatique</h3><ul><li>Recenser et identifier les ressources numériques</li><li>Mettre en place et vérifier les niveaux d’habilitation associés à un service</li></ul></li>
     <li><h3>Mettre à disposition des utilisateurs un service informatique</h3><ul><li>Réaliser les tests d’intégration et d’acceptation d’un service</li><li>Déployer un service</li><li>Accompagner les utilisateurs dans la mise en place d’un service</li></ul></li>
+    <li><h3>Travailler en mode projet</h3><ul><li>Analyser les objectifs et les modalités d’organisation d’un projet, avec le recensement des écrans</li></ul></li>
   </ul>
 </section>
 
@@ -114,8 +172,8 @@
   <div class="two">
     <h2>Ce que j’en retiens</h2>
     <div class="prose">
-      <p class="about__big">Suivre toujours le même ordre évite les oublis.</p>
-      <p class="muted">Le contrôle final se fait depuis la session de l’utilisateur, car un compte administrateur peut masquer un problème de droits.</p>
+      <p class="about__big">L’automatisation fait gagner du temps, à condition de savoir refaire à la main.</p>
+      <p class="muted">Les postes arrivés vides me l’ont montré. Il faut connaître l’ordre des étapes, et comprendre pourquoi le câble passe avant le Wi‑Fi.</p>
     </div>
   </div>
 </section>
@@ -124,9 +182,9 @@
 <footer class="foot deep">
   <div class="wrap">
     <div class="foot__in">
-      <h2>La suite : répondre aux utilisateurs</h2>
+      <h2>La suite : répondre aux utilisateurs</h2>
       <div class="btns">
-        <a class="btn btn--main" href="mission-support.html" data-cable><span class="leds" aria-hidden="true"><i></i><i></i></span>Lire la mission 2</a>
+        <a class="btn btn--main" href="mission-support.html"><span class="leds" aria-hidden="true"><i></i><i></i></span>Lire la mission 2</a>
         <button class="btn btn--line" type="button" data-copy>
           <span class="swap"><span>Copier le lien du portfolio</span><span aria-live="polite"><svg width="18" height="16" viewBox="0 0 18 16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="tick" d="M2 8.5 7 13 16 2.5"/></svg>Lien copié</span></span>
         </button>
@@ -134,7 +192,7 @@
     </div>
     <div class="foot__end">
       <span>William Largeaut, BTS SIO option SISR, PST&amp;B</span>
-      <span>Version 1, BTS blanc, épreuve E5</span>
+      <span>Version 2, BTS blanc de janvier 2027</span>
     </div>
   </div>
 </footer>
